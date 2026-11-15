@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "url": "https://ssm-audio.github.io/ir-studio/download.html",
+  "notes": "First public release of IR Studio: a free impulse-response plugin. Play an IR with zero latency, generate synthetic IRs, measure a room or a device (sweep, MLS) and edit IRs. VST3 for Windows 10/11.\nMixer: six IR slots with Level and Delay knobs, polarity, mute and solo. Drag rows to swap or copy, row menu, group selection, rename, Save mix as one WAV.\nAlign: drag an IR sideways to set its delay; Auto Align sets delay and polarity so the IRs add up."
+}
