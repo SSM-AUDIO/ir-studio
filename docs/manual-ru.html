@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IR Studio - Руководство</title>
+<style>
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 760px; margin: 2em auto; padding: 0 1em; color: #1b2233; }
+h1 { margin-bottom: 0; } h2 { margin-top: 1.6em; border-bottom: 1px solid #ddd; } .v { color: #667; margin-top: 0; }
+kbd { background: #eef; border-radius: 3px; padding: 0 4px; } li { margin: .25em 0; }
+</style></head><body>
+<h1>IR Studio</h1>
+<p class="v">Руководство - версия 1.0.0 - SSM-Audio</p>
+
+<h2>Начало</h2>
+<ol>
+<li>Добавьте IR Studio на дорожку.</li>
+<li>Введите e-mail и нажмите <b>Activate</b> (один раз нужен интернет).</li>
+<li>Загрузите импульс (IR): <b>Load IR...</b> или перетащите .wav на окно.</li>
+</ol>
+
+<h2>Player</h2>
+<ul>
+<li><b>Channels</b>: Mono, Stereo или True Stereo (2x2: четыре пути LL, LR, RL, RR; нужен 4-канальный WAV). Галочки включают и выключают отдельные пути.</li>
+<li><b>Wet / Dry</b>, <b>Output Gain</b>, <b>Bypass</b>.</li>
+<li><b>Partition Size</b>: больше = меньше нагрузка на длинных IR. Задержки нет.</li>
+<li>Вкладки графика: Waveform, Spectrum, Frequency Response, Phase, Group Delay. Waveform: щелчок ставит курсор, колесо - масштаб, двойной щелчок - сброс.</li>
+<li><b>Analysis</b>: пик, RMS, шумовой пол и качество IR.</li>
+<li><b>Save IR</b>: сохраняет IR в том виде, как он звучит (WAV 24 бит или float). <b>Clear IR</b> убирает его.</li>
+</ul>
+
+<h2>Правка IR</h2>
+<p>Любую правку можно отменить (<b>Undo</b>, <b>Redo</b>, <b>Revert</b>); <b>Permanent...</b> закрепляет правки.</p>
+<ul>
+<li><b>Trim Start / Trim End</b>: обрезать до / после курсора. <b>Fade In / Fade Out</b>: нарастание до курсора / затухание от курсора.</li>
+<li><b>Reverse</b>, <b>Normalize</b> (пик 0 dBFS), <b>Invert</b>, <b>Remove DC</b>.</li>
+<li><b>Gain</b> (дБ), <b>Time Stretch</b> (%), <b>Resample</b>: введите значение и нажмите <kbd>Enter</kbd>.</li>
+<li><b>More...</b>: обрезка, сдвиг, затухания в мс, удаление тишины, окно хвоста, минимальная / линейная фаза, сглаживание, EQ.</li>
+</ul>
+
+<h2>Generator</h2>
+<p>Выберите тип (Room, Hall, Cabinet, Filter, Modal, Reverse swell), задайте длину, T60, ширину и seed, нажмите <b>Generate synthetic IR</b>. Созданные IR помечаются SYNTHETIC.</p>
+
+<h2>Capture</h2>
+<ol>
+<li><b>Save test signal...</b> (свип или MLS). Mono, Stereo или True Stereo определяет кнопка Channels.</li>
+<li>Проиграйте файл через устройство в DAW и запишите результат с той же частотой дискретизации.</li>
+<li>Перетащите запись на окно. IR рассчитается; проверьте итог и нажмите <b>Use as IR</b>.</li>
+</ol>
+<p>Редкие настройки - в <b>Signal options...</b> и <b>Options...</b>.</p>
+
+<h2>Mixer</h2>
+<ul>
+<li>Шесть слотов. В каждом: <b>Load...</b> (или перетащите .wav на строку), крутилки Level и Delay, полярность (&Oslash;), Mute, Solo.</li>
+<li>Крутилки: тяните вверх или вниз (Shift - точнее), двойной щелчок - 0, правая кнопка - ввод значения.</li>
+<li>Перетащите строку на другую - слоты поменяются (Ctrl - копия). Правая кнопка на строке: Copy / Paste slot, Copy / Paste settings, Reset settings, Rename, Copy name, Select all, Clear.</li>
+<li>Щелчок выделяет строку, Ctrl+щелчок добавляет, Shift+щелчок выделяет диапазон. Изменение на выделенной строке применяется ко всем выделенным.</li>
+<li>Микс - это IR, который играет плагин. Правки со страницы Player остаются поверх него.</li>
+<li>Вкладка <b>Align</b>: тяните IR вбок, чтобы задать задержку, двойной щелчок - сброс. <b>Auto Align</b> подбирает задержку и полярность, чтобы IR складывались; <b>Undo align</b> возвращает.</li>
+<li><b>Save mix</b>: сохраняет микс одним WAV.</li>
+</ul>
+
+<h2>Меню (шестерёнка)</h2>
+<p>Размер окна, руководства, сайт, Telegram, Check for updates, Activation, About.</p>
+
+<p style="margin-top:2em;color:#667">IR Studio бесплатный. (c) 2026 SSM-Audio. VST - торговая марка Steinberg Media Technologies GmbH.</p>
+</body></html>

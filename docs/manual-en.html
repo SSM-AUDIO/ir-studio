@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IR Studio - Manual</title>
+<style>
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 760px; margin: 2em auto; padding: 0 1em; color: #1b2233; }
+h1 { margin-bottom: 0; } h2 { margin-top: 1.6em; border-bottom: 1px solid #ddd; } .v { color: #667; margin-top: 0; }
+kbd { background: #eef; border-radius: 3px; padding: 0 4px; } li { margin: .25em 0; }
+</style></head><body>
+<h1>IR Studio</h1>
+<p class="v">Manual - version 1.0.0 - SSM-Audio</p>
+
+<h2>Start</h2>
+<ol>
+<li>Add IR Studio to a track.</li>
+<li>Enter your e-mail and press <b>Activate</b> (internet is needed once).</li>
+<li>Load an impulse response (IR): <b>Load IR...</b> or drop a .wav file on the window.</li>
+</ol>
+
+<h2>Player</h2>
+<ul>
+<li><b>Channels</b>: Mono, Stereo or True Stereo (2x2: four paths LL, LR, RL, RR; use a 4-channel WAV). The checkboxes switch single paths on and off.</li>
+<li><b>Wet / Dry</b>, <b>Output Gain</b>, <b>Bypass</b>.</li>
+<li><b>Partition Size</b>: larger = less CPU on long IRs. There is no latency.</li>
+<li>Graph tabs: Waveform, Spectrum, Frequency Response, Phase, Group Delay. Waveform: click to set the cursor, wheel to zoom, double click to reset.</li>
+<li><b>Analysis</b>: peak, RMS, noise floor and quality of the IR.</li>
+<li><b>Save IR</b>: writes the IR as you hear it (24-bit or float WAV). <b>Clear IR</b> removes it.</li>
+</ul>
+
+<h2>Editing the IR</h2>
+<p>Every edit can be undone (<b>Undo</b>, <b>Redo</b>, <b>Revert</b>); <b>Permanent...</b> keeps the edits.</p>
+<ul>
+<li><b>Trim Start / Trim End</b>: cut before / after the cursor. <b>Fade In / Fade Out</b>: fade up to / from the cursor.</li>
+<li><b>Reverse</b>, <b>Normalize</b> (peak 0 dBFS), <b>Invert</b>, <b>Remove DC</b>.</li>
+<li><b>Gain</b> (dB), <b>Time Stretch</b> (%), <b>Resample</b>: type a value and press <kbd>Enter</kbd>.</li>
+<li><b>More...</b>: crop, shift, fades in ms, silence removal, tail window, minimum / linear phase, smoothing, EQ.</li>
+</ul>
+
+<h2>Generator</h2>
+<p>Choose a type (Room, Hall, Cabinet, Filter, Modal, Reverse swell), set length, T60, width and seed, press <b>Generate synthetic IR</b>. Generated IRs are marked SYNTHETIC.</p>
+
+<h2>Capture</h2>
+<ol>
+<li><b>Save test signal...</b> (sweep or MLS). The Channels setting decides Mono, Stereo or True Stereo.</li>
+<li>Play the file through your device in your DAW and record the output at the same sample rate.</li>
+<li>Drop the recording on the window. The IR is calculated; check the summary, then press <b>Use as IR</b>.</li>
+</ol>
+<p><b>Signal options...</b> and <b>Options...</b> hold the rarely needed settings.</p>
+
+<h2>Mixer</h2>
+<ul>
+<li>Six slots. Each: <b>Load...</b> (or drop a .wav on the row), Level and Delay knobs, polarity (&Oslash;), Mute, Solo.</li>
+<li>Knobs: drag up or down (Shift: fine), double click: 0, right click: type a value.</li>
+<li>Drag a row onto another to swap them (Ctrl: copy). Right click a row: Copy / Paste slot, Copy / Paste settings, Reset settings, Rename, Copy name, Select all, Clear.</li>
+<li>Click selects a row, Ctrl+click adds, Shift+click selects a range. A change on a selected row is applied to all selected rows.</li>
+<li>The mix is the IR the plugin plays. Edits made on the Player page stay on top of it.</li>
+<li><b>Align</b> tab: drag an IR sideways to set its delay, double click to reset. <b>Auto Align</b> sets delay and polarity so the IRs add up; <b>Undo align</b> goes back.</li>
+<li><b>Save mix</b>: writes the mix as one WAV.</li>
+</ul>
+
+<h2>Menu (gear)</h2>
+<p>Window size, manuals, website, Telegram, Check for updates, Activation, About.</p>
+
+<p style="margin-top:2em;color:#667">IR Studio is free. (c) 2026 SSM-Audio. VST is a trademark of Steinberg Media Technologies GmbH.</p>
+</body></html>
