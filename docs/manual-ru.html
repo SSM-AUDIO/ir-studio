@@ -5,7 +5,37 @@
 body { font: 16px/1.5 system-ui, sans-serif; max-width: 760px; margin: 2em auto; padding: 0 1em; color: #1b2233; }
 h1 { margin-bottom: 0; } h2 { margin-top: 1.6em; border-bottom: 1px solid #ddd; } .v { color: #667; margin-top: 0; }
 kbd { background: #eef; border-radius: 3px; padding: 0 4px; } li { margin: .25em 0; }
-</style></head><body>
+</style><style>
+  :root { color-scheme: light dark; --ink:#1d2026; --muted:#5d6572; --line:#d9dce2; --accent:#6b46d9; --panel:#f4f1fb; --warn:#fff5e0; --warnline:#e0a030; --tip:#e9f8f0; --tipline:#2a9d63; --bg:#fff; --code:#eef0f4; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e8eaee; --muted:#9aa0ac; --line:#343840; --accent:#b07cff; --panel:#23262b; --warn:#3a3020; --tip:#1d3328; --bg:#15171a; --code:#262a31; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 "Segoe UI", system-ui, Arial, sans-serif; }
+  header.top { background:#17191d; color:#fff; padding:28px 20px; text-align:center; }
+  header.top h1 { margin:0; font-size:34px; letter-spacing:.03em; border:none; color:#fff; }
+  header.top .sub { color:#b07cff; font-size:18px; margin-top:4px; }
+  header.top .ver { color:#9aa0ac; font-size:14px; margin-top:8px; }
+  header.top a { color:#cfd2da; }
+  main { max-width:900px; margin:0 auto; padding:10px 20px 60px; }
+  h1 { font-size:26px; margin:46px 0 12px; padding-bottom:6px; border-bottom:2px solid var(--accent); }
+  h2 { font-size:19px; margin:28px 0 8px; color:var(--accent); }
+  h3 { font-size:16px; margin:20px 0 4px; }
+  p { margin:0 0 12px; } ul, ol { margin:0 0 14px; padding-left:24px; } li { margin-bottom:5px; }
+  code, kbd { font-family:Consolas, "Courier New", monospace; font-size:14px; background:var(--code); padding:1px 6px; border-radius:4px; }
+  kbd { border:1px solid var(--line); }
+  table { border-collapse:collapse; width:100%; margin:8px 0 18px; font-size:15px; display:block; overflow-x:auto; }
+  th, td { border:1px solid var(--line); padding:7px 10px; vertical-align:top; text-align:left; }
+  th { background:var(--panel); font-weight:600; }
+  .tip, .warn { padding:10px 14px; margin:14px 0; border-left:4px solid; border-radius:4px; }
+  .tip { background:var(--tip); border-color:var(--tipline); } .warn { background:var(--warn); border-color:var(--warnline); }
+  .tip b:first-child, .warn b:first-child { display:block; margin-bottom:2px; }
+  figure { margin:16px 0; text-align:center; } figure img { max-width:100%; border-radius:8px; border:1px solid var(--line); }
+  figcaption { font-size:13px; color:var(--muted); margin-top:6px; }
+  nav.toc { background:var(--panel); border-radius:10px; padding:14px 22px; margin:20px 0; columns:2; column-gap:30px; } nav.toc a { color:inherit; text-decoration:none; display:block; padding:2px 0; } nav.toc a:hover { color:var(--accent); }
+  .steps { counter-reset:s; list-style:none; padding-left:0; } .steps li { counter-increment:s; position:relative; padding-left:38px; margin-bottom:10px; }
+  .steps li::before { content:counter(s); position:absolute; left:0; top:1px; width:26px; height:26px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:13px; text-align:center; line-height:26px; }
+  footer { border-top:1px solid var(--line); margin-top:50px; padding-top:16px; color:var(--muted); font-size:14px; }
+  @media (max-width:640px) { nav.toc { columns:1; } }
+</style><style>body{max-width:none;margin:0;padding:0} header.top h1{margin:0} main{max-width:900px;margin:auto;padding:10px 20px 60px}</style></head><body><header class="top"><h1>IR Studio</h1><div class="sub">Руководство</div><div class="ver"><a href="download.html">Скачать</a> · <a href="https://ssm-audio.github.io/">SSM-Audio</a></div></header><main>
 <h1>IR Studio</h1>
 <p class="v">Руководство - версия 1.0.0 - SSM-Audio</p>
 
@@ -61,4 +91,4 @@ kbd { background: #eef; border-radius: 3px; padding: 0 4px; } li { margin: .25em
 <p>Размер окна, руководства, сайт, Telegram, Check for updates, Activation, About.</p>
 
 <p style="margin-top:2em;color:#667">IR Studio бесплатный. (c) 2026 SSM-Audio. VST - торговая марка Steinberg Media Technologies GmbH.</p>
-</body></html>
+</main></body></html>
