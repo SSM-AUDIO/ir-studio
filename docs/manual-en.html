@@ -1,11 +1,4 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IR Studio - Manual</title>
-<style>
-body { font: 16px/1.5 system-ui, sans-serif; max-width: 760px; margin: 2em auto; padding: 0 1em; color: #1b2233; }
-h1 { margin-bottom: 0; } h2 { margin-top: 1.6em; border-bottom: 1px solid #ddd; } .v { color: #667; margin-top: 0; }
-kbd { background: #eef; border-radius: 3px; padding: 0 4px; } li { margin: .25em 0; }
-</style><style>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>IR Studio — User Manual</title><style>
   :root { color-scheme: light dark; --ink:#1d2026; --muted:#5d6572; --line:#d9dce2; --accent:#6b46d9; --panel:#f4f1fb; --warn:#fff5e0; --warnline:#e0a030; --tip:#e9f8f0; --tipline:#2a9d63; --bg:#fff; --code:#eef0f4; }
   @media (prefers-color-scheme: dark) { :root { --ink:#e8eaee; --muted:#9aa0ac; --line:#343840; --accent:#b07cff; --panel:#23262b; --warn:#3a3020; --tip:#1d3328; --bg:#15171a; --code:#262a31; } }
   * { box-sizing: border-box; }
@@ -35,18 +28,25 @@ kbd { background: #eef; border-radius: 3px; padding: 0 4px; } li { margin: .25em
   .steps li::before { content:counter(s); position:absolute; left:0; top:1px; width:26px; height:26px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:13px; text-align:center; line-height:26px; }
   footer { border-top:1px solid var(--line); margin-top:50px; padding-top:16px; color:var(--muted); font-size:14px; }
   @media (max-width:640px) { nav.toc { columns:1; } }
-</style><style>body{max-width:none;margin:0;padding:0} header.top h1{margin:0} main{max-width:900px;margin:auto;padding:10px 20px 60px}</style></head><body><header class="top"><h1>IR Studio</h1><div class="sub">User Manual</div><div class="ver"><a href="download.html">Download</a> · <a href="https://ssm-audio.github.io/">SSM-Audio</a></div></header><main>
-<h1>IR Studio</h1>
+</style></head><body><header class="top"><h1>IR STUDIO</h1><div class="sub">User Manual</div><div class="ver">VST3 · Windows · macOS · <a href="manual-ru.html">Русская версия</a> · <a href="download.html">Download</a> · <a href="https://www.youtube.com/@SSM-AUDIO">Video</a></div></header><main><nav class="toc"><a href="#section-1">IR Studio</a>
+<a href="#section-2">Start</a>
+<a href="#section-3">Player</a>
+<a href="#section-4">Editing the IR</a>
+<a href="#section-5">Generator</a>
+<a href="#section-6">Capture</a>
+<a href="#section-7">Mixer</a>
+<a href="#section-8">Menu (gear)</a></nav>
+<h1 id="section-1">IR Studio</h1>
 <p class="v">Manual - version 1.0.0 - SSM-Audio</p>
 
-<h2>Start</h2>
+<h1 id="section-2">Start</h1>
 <ol>
 <li>Add IR Studio to a track.</li>
 <li>Enter your e-mail and press <b>Activate</b> (internet is needed once).</li>
 <li>Load an impulse response (IR): <b>Load IR...</b> or drop a .wav file on the window.</li>
 </ol>
 
-<h2>Player</h2>
+<h1 id="section-3">Player</h1>
 <ul>
 <li><b>Channels</b>: Mono, Stereo or True Stereo (2x2: four paths LL, LR, RL, RR; use a 4-channel WAV). The checkboxes switch single paths on and off.</li>
 <li><b>Wet / Dry</b>, <b>Output Gain</b>, <b>Bypass</b>.</li>
@@ -56,7 +56,7 @@ kbd { background: #eef; border-radius: 3px; padding: 0 4px; } li { margin: .25em
 <li><b>Save IR</b>: writes the IR as you hear it (24-bit or float WAV). <b>Clear IR</b> removes it.</li>
 </ul>
 
-<h2>Editing the IR</h2>
+<h1 id="section-4">Editing the IR</h1>
 <p>Every edit can be undone (<b>Undo</b>, <b>Redo</b>, <b>Revert</b>); <b>Permanent...</b> keeps the edits.</p>
 <ul>
 <li><b>Trim Start / Trim End</b>: cut before / after the cursor. <b>Fade In / Fade Out</b>: fade up to / from the cursor.</li>
@@ -65,10 +65,10 @@ kbd { background: #eef; border-radius: 3px; padding: 0 4px; } li { margin: .25em
 <li><b>More...</b>: crop, shift, fades in ms, silence removal, tail window, minimum / linear phase, smoothing, EQ.</li>
 </ul>
 
-<h2>Generator</h2>
+<h1 id="section-5">Generator</h1>
 <p>Choose a type (Room, Hall, Cabinet, Filter, Modal, Reverse swell), set length, T60, width and seed, press <b>Generate synthetic IR</b>. Generated IRs are marked SYNTHETIC.</p>
 
-<h2>Capture</h2>
+<h1 id="section-6">Capture</h1>
 <ol>
 <li><b>Save test signal...</b> (sweep or MLS). The Channels setting decides Mono, Stereo or True Stereo.</li>
 <li>Play the file through your device in your DAW and record the output at the same sample rate.</li>
@@ -76,7 +76,7 @@ kbd { background: #eef; border-radius: 3px; padding: 0 4px; } li { margin: .25em
 </ol>
 <p><b>Signal options...</b> and <b>Options...</b> hold the rarely needed settings.</p>
 
-<h2>Mixer</h2>
+<h1 id="section-7">Mixer</h1>
 <ul>
 <li>Six slots. Each: <b>Load...</b> (or drop a .wav on the row), Level and Delay knobs, polarity (&Oslash;), Mute, Solo.</li>
 <li>Knobs: drag up or down (Shift: fine), double click: 0, right click: type a value.</li>
@@ -87,7 +87,7 @@ kbd { background: #eef; border-radius: 3px; padding: 0 4px; } li { margin: .25em
 <li><b>Save mix</b>: writes the mix as one WAV.</li>
 </ul>
 
-<h2>Menu (gear)</h2>
+<h1 id="section-8">Menu (gear)</h1>
 <p>Window size, manuals, website, Telegram, Check for updates, Activation, About.</p>
 
 <p style="margin-top:2em;color:#667">IR Studio is free. (c) 2026 SSM-Audio. VST is a trademark of Steinberg Media Technologies GmbH.</p>
